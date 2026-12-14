@@ -5,6 +5,15 @@ A terminal-based Java application for generating customer quotations at a comput
 
 This program was written for an Assignment during my Higher Diplomacy in Cybersecurity and was submitted November 15th, 2026. It earned a First Class Honours equivalent grade (83%).
 
+## Features
+- Customer name & input menu validation
+- Four repair service options with predefined prices
+- Options €20 express service charge
+- 10% student discount
+- Itemised customer quotations
+- In-memory storage of up to five quotation values
+- Statistical summary reporting
+
 ## Technologies
 Java | Scanner | CLI
 
