@@ -29,9 +29,9 @@ This is a simple CLI-based Java application and can be run directly from the ter
 
 ### Quotation Input & Output
 
-![Quotation]
+![Quotation][screenshots/quotation.png]
 
 ### Quotation Summary Screen
 
-[]
+[Summary][screenshots/summary.png]
 
