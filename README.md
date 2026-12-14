@@ -3,7 +3,7 @@
 ## Overview
 A terminal-based Java application for generating customer quotations at a computer repair shop. The program calculates quotation charges based on the customer's request and adds on express service fees or deducts a student discount as appropriate. It can also generate a summary of quotations created during a session.
 
-This program was written for an Assignment during my Higher Diplomacy in Cybersecurity and was submitted November 15th, 2026. It earned a First Class Honours equivalent grade (86%).
+This program was written for an Assignment during my Higher Diplomacy in Cybersecurity and was submitted November 15th, 2026. It earned a First Class Honours equivalent grade (83%).
 
 ## Technologies
 Java | Scanner | CLI
